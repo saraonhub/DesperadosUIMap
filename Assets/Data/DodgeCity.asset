@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d95cb9239e4f46b68100e21abec590a, type: 3}
+  m_Name: DodgeCity
+  m_EditorClassIdentifier: Assembly-CSharp::PlaceData
+  placeName: Dodge City
+  type: 0
+  image: {fileID: 758233258186261239, guid: c19d039041b19447fa4723535debf77c, type: 3}
+  services:
+  - icon: {fileID: -6168301650379281949, guid: f32190db52bf249cc830544b4b5ff7d7, type: 3}
+    label: Store
+  - icon: {fileID: -4098407145477452113, guid: 40998de7d3e314e5cb878a5796940ca6, type: 3}
+    label: Blacksmith
+  - icon: {fileID: 708441054694149816, guid: 9c8d6e50de73b491b849b8d7f491006f, type: 3}
+    label: Stables
+  - icon: {fileID: -2898899294925095815, guid: ae360351e0a634ce69225daabff338c1, type: 3}
+    label: Doctor
+  - icon: {fileID: -5955715402891607760, guid: bce39c5da756f4d26b64a581a2f4da0f, type: 3}
+    label: Saloon
+  - icon: {fileID: -2584123136100918464, guid: 359be4cf46d03459cafa885f6cdfd684, type: 3}
+    label: Hotel
+  - icon: {fileID: -3623131089959304806, guid: 8a76c82babaee47dc992d5358fe3c633, type: 3}
+    label: Train Station
+  activities:
+  - icon: {fileID: -3864618796654508482, guid: bdc4c4992fde44daf8e4d08649d85853, type: 3}
+    label: Stranger
+  - icon: {fileID: -4811373968301279275, guid: 84e5ceb1b0fba4894891584badc1cea7, type: 3}
+    label: Cards
+  - icon: {fileID: 816234013366684664, guid: 928d2ea22d1fe47e6881bdd7d211efa9, type: 3}
+    label: Bounty
+  - icon: {fileID: 3568387233459386385, guid: 5f848c9f1fe5b4af8b529b32fe6cfd54, type: 3}
+    label: Church
+  - icon: {fileID: 2351079290619271157, guid: 7784844abefb1428493559924ef683f9, type: 3}
+    label: Post Office
+  - icon: {fileID: 4632556262282562794, guid: 18dc584fe7ab74c639574afb0b482b5b, type: 3}
+    label: Rustling
