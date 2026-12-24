@@ -80,5 +80,5 @@ All scripts live in the `DesperadosMap` namespace.
 ## 👩‍💻 Author
  
 **_Sara Popović_**
-[LinkedIn](www.linkedin.com/in/sara-popovic24) · Email: sarapopovic24@yahoo.com
+ [LinkedIn](https://www.linkedin.com/in/sara-popovic24) · Email: sarapopovic24@yahoo.com
  
