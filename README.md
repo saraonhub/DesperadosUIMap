@@ -7,6 +7,8 @@
 <img width="1470" height="817" alt="Screenshot 2026-12-24 at 23 31 54" src="https://github.com/user-attachments/assets/d0aedf53-0919-46ef-8241-ba0daf92e627" />
 <img width="1470" height="816" alt="Screenshot 2026-12-24 at 23 31 13" src="https://github.com/user-attachments/assets/3ceb4ba2-4c00-4142-9e42-f7fe9cab4b31" />
 
+[![Demo](https://img.shields.io/badge/%E2%96%B6%20DEMO-SEE%20HERE-C0392B?style=for-the-badge)](https://canva.link/isen6034yyt2xsn)
+
 
 **A data-driven, interactive Wild West map UI built in Unity.**
 Zoom to your cursor, drag to explore, click a town to open its info card, set a waypoint and fast travel.
